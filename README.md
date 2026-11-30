@@ -23,9 +23,11 @@ AI coding agents are useful precisely because they can read files, run commands,
 - [agent-sandbox.nix](https://github.com/archie-judd/agent-sandbox.nix) - Nix wrappers for constrained AI CLI execution with explicit package and network allowances.
 - [cco](https://github.com/nikvdp/cco) - Thin launcher that picks a local sandbox backend rather than implementing one from scratch.
 - [nixcage](https://github.com/hamidr/nixcage) - Nix environment sandboxing with `bubblewrap` on Linux and `sandbox-exec` on macOS.
+- [opencode-any-sandbox](https://github.com/carlostapiacl/opencode-any-sandbox) - OpenCode plugin that runs the agent's shell inside TartarOS or Sandbox Runtime, with config and git-hook paths read-only.
 - [Pent](https://github.com/valentinradu/pent) - Native OS process sandbox for untrusted commands.
 - [Sandbox Runtime](https://github.com/anthropic-experimental/sandbox-runtime) - OS-level filesystem and network restriction layer without containers.
 - [sandnix](https://github.com/srid/sandnix) - Nix module for wrapping programs with Landlock or `sandbox-exec`.
+- [TartarOS](https://github.com/carlostapiacl/tartaros) - Local agent sandbox in one binary: Landlock and seccomp on Linux, Seatbelt on macOS, egress allowlist.
 - [workmux](https://github.com/raine/workmux) - Git worktree and `tmux` workflow isolation; useful alongside a real sandbox, but not a full security boundary by itself.
 - [yoloAI](https://github.com/kstenerud/yoloai) - Multi-backend local runner that can use macOS Seatbelt, Tart, or Docker with review/apply workflow.
 
@@ -114,6 +116,7 @@ AI coding agents are useful precisely because they can read files, run commands,
 - [OpenShell](https://github.com/NVIDIA/OpenShell) - NVIDIA runtime that enforces declarative file, network, and process policies on sandboxed agents, with human review for risky access changes.
 - [predicate-secure](https://github.com/PredicateSystems/predicate-secure) - Policy-based authorization and post-run verification for agents.
 - [punkgo-jack](https://github.com/PunkGo/punkgo-jack) - Audit and receipt layer for agent actions via Merkle-logged hook events.
+- [seisin](https://github.com/carlostapiacl/seisin) - Per-role folders and keys for several coding agents in one repository, enforced by an OS sandbox; a denied write names the owner.
 - [shannot](https://github.com/corv89/shannot) - Human-in-the-loop execution and approval flow for LLM agents.
 
 ### Linux
