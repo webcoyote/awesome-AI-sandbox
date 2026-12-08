@@ -98,6 +98,7 @@ AI coding agents are useful precisely because they can read files, run commands,
 
 ### Linux
 
+- [boxfork](https://github.com/mvplab-ai/boxfork) - Self-hosted gVisor sandbox service for AI agents, with snapshot, fork and reset, GPU sandboxes, and an MCP server.
 - [Greywall](https://github.com/greyhavenhq/greywall) - Local sandbox with live network-control and visibility features.
 - [runbox](https://github.com/sahilb315/runbox) - Minimal container-like sandbox implementation in C.
 - [sbox](https://github.com/cvpaul/sbox) - Small isolation-first sandbox project.
