@@ -107,6 +107,7 @@ AI coding agents are useful precisely because they can read files, run commands,
 
 ### Multiplatform
 
+- [Cactus](https://github.com/f-lucini/Cactus) - Container sessions for coding agents with short-lived, least-privilege AWS credentials, just-in-time permission requests the user approves, optional deletion, escalation and exfiltration guards, an egress allowlist, and a host-side journal checked against CloudTrail.
 - [claude-rule-enforcer](https://github.com/tech-and-ai/claude-rule-enforcer) - Restriction and rules enforcement around Claude Code behavior.
 - [Cupcake](https://github.com/eqtylab/cupcake) - OPA/Rego-based hook enforcement for coding agents.
 - [deepclause-sdk](https://github.com/deepclause/deepclause-sdk) - Policy/runtime SDK for DML-style authorization logic.
