@@ -61,6 +61,7 @@ AI coding agents are useful precisely because they can read files, run commands,
 - [coderunner](https://github.com/instavm/coderunner) - Hosted-style sandbox runner for untrusted AI code.
 - [K7](https://github.com/katakate/k7) - Self-hosted lightweight VM sandbox infrastructure with API and SDK support.
 - [smolVM](https://github.com/smol-machines/smolvm) - Local microVM manager for ephemeral and persistent isolated workloads.
+- [TestMu Embody](https://github.com/LambdaTest/embody) - Hosted service that leases an agent its own macOS or Linux VM, Android emulator, iOS Simulator or real phone over MCP; the machine is wiped when the lease ends.
 
 ### macOS
 
