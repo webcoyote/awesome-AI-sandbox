@@ -55,6 +55,7 @@ AI coding agents are useful precisely because they can read files, run commands,
 
 ### Multiplatform
 
+- [AgentBox](https://github.com/madarco/agentbox) - Run Claude Code, Codex or any agent in parallel, in isolated boxes that work as you, with your skills, memories and subscription. On your Mac (Docker or VMs) or in the cloud (Hetzner, DigitalOcean, Daytona, Vercel Sandbox, E2B).
 - [boxed](https://github.com/akshayaggarwal99/boxed) - Code-execution engine for untrusted agent code across Docker, Firecracker, and Wasm.
 - [boxlite-labs/boxlite](https://github.com/boxlite-labs/boxlite) - Closely related BoxLite implementation under a different org namespace.
 - [BoxLite](https://github.com/boxlite-ai/boxlite) - Embeddable VM-style sandboxing with snapshots and persistent state.
