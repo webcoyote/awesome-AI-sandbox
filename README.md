@@ -28,6 +28,7 @@ AI coding agents are useful precisely because they can read files, run commands,
 - [sandnix](https://github.com/srid/sandnix) - Nix module for wrapping programs with Landlock or `sandbox-exec`.
 - [workmux](https://github.com/raine/workmux) - Git worktree and `tmux` workflow isolation; useful alongside a real sandbox, but not a full security boundary by itself.
 - [yoloAI](https://github.com/kstenerud/yoloai) - Multi-backend local runner that can use macOS Seatbelt, Tart, or Docker with review/apply workflow.
+- [aigate](https://github.com/axeforging/aigate) - Kernel-enforced file, command, and network isolation for coding agents using `bubblewrap` on Linux, Seatbelt on macOS, and AppContainer on Windows.
 
 ### macOS
 
@@ -68,6 +69,7 @@ AI coding agents are useful precisely because they can read files, run commands,
 - [Chamber](https://github.com/cirruslabs/chamber) - Ephemeral Tart-based macOS VM runner for Claude or Codex.
 - [ClodPod](https://github.com/webcoyote/clodpod) - macOS VM workflow that maps host projects into a guest environment.
 - [lima-devbox](https://github.com/recodelabs/lima-devbox) - Lima-based VM dev sandbox workflow for Mac.
+- [shuru](https://github.com/superhq-ai/shuru) - Local-first, ephemeral microVM sandbox for AI agents using Virtualization.framework, with experimental KVM support on Linux.
 
 ### Linux
 
@@ -78,6 +80,7 @@ AI coding agents are useful precisely because they can read files, run commands,
 - [hhtpcd/firecracker-sandbox](https://github.com/hhtpcd/firecracker-sandbox) - Another Firecracker sandbox implementation.
 - [nervos](https://github.com/ashishgituser/nervos) - Firecracker-microVM sandbox for AI agents.
 - [python-firecracker](https://github.com/okeso/python-firecracker) - Python interface for Firecracker rather than a full agent sandbox product.
+- [arrakis](https://github.com/abshkbh/arrakis) - Self-hosted microVM sandbox for agent code execution and computer use, with snapshot-based backtracking, a REST API, and a Python SDK.
 
 ## Containers, LXC, and packaged runtimes
 
@@ -139,6 +142,8 @@ AI coding agents are useful precisely because they can read files, run commands,
 - [Minijail](https://github.com/google/minijail) - ChromeOS/Android containment launcher and library.
 - [sacre_bleu](https://github.com/hsaliak/sacre_bleu) - Seccomp and Landlock policy generation, injection, and enforcement suite for Linux binaries.
 - [syd](https://git.sr.ht/~alip/syd) - Userspace syscall-intercepting Linux sandbox.
+- [loopholelabs/firecracker](https://github.com/loopholelabs/firecracker) - Firecracker fork that adds live migration of microVMs.
+- [landrun](https://github.com/zouuup/landrun) - Unprivileged Landlock-based CLI for running Linux processes with filesystem and network restrictions.
 
 ## Profiles, templates, and operational helpers
 
@@ -172,6 +177,7 @@ AI coding agents are useful precisely because they can read files, run commands,
 - [VTCode](https://github.com/vinhnx/vtcode) - Coding agent with strong shell-safety posture, but not primarily a sandbox runtime.
 - [YourOwnPersonalJean-Luc](https://github.com/waynecider/yourownpersonaljean-luc) - Local coding agent with defense-in-depth positioning.
 - [zapcode](https://github.com/TheUncharted/zapcode) - Sandboxed TypeScript execution engine for AI tools, closer to a specialized runtime than a full workstation sandbox.
+- [BrowserPod](https://github.com/leaningtech/browserpod-meta) - WebAssembly Linux-like VM that runs Node.js, Python, and other runtimes inside the browser sandbox.
 
 ## References
 
