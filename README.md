@@ -76,6 +76,7 @@ AI coding agents are useful precisely because they can read files, run commands,
 
 - [agentsafe](https://github.com/sarthak30/agentsafe) - Per-task microVM sandbox for AI agents.
 - [avkcode/firecracker-sandbox](https://github.com/avkcode/firecracker-sandbox) - Firecracker-based sandbox experiment.
+- [bead](https://bead.run) - Managed Linux microVM sandboxes for agents, with pause and resume that preserve memory.
 - [bunkervm](https://github.com/ashishgituser/bunkervm) - Tiny Linux VM environment positioned as a simple safe machine for agents.
 - [Cleanroom](https://github.com/buildkite/cleanroom) - Self-hosted microVM sandbox with deny-by-default egress and credential proxying.
 - [hhtpcd/firecracker-sandbox](https://github.com/hhtpcd/firecracker-sandbox) - Another Firecracker sandbox implementation.
