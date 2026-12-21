@@ -59,6 +59,7 @@ AI coding agents are useful precisely because they can read files, run commands,
 - [boxed](https://github.com/akshayaggarwal99/boxed) - Code-execution engine for untrusted agent code across Docker, Firecracker, and Wasm.
 - [boxlite-labs/boxlite](https://github.com/boxlite-labs/boxlite) - Closely related BoxLite implementation under a different org namespace.
 - [BoxLite](https://github.com/boxlite-ai/boxlite) - Embeddable VM-style sandboxing with snapshots and persistent state.
+- [briqyard](https://github.com/briq-cloud/briqyard) - Open-source (AGPL-3.0) Rust microVM runtime that runs OCI images in Firecracker with durable disks, snapshots, forks and sleep/wake; powers the hosted briq service for agents.
 - [coderunner](https://github.com/instavm/coderunner) - Hosted-style sandbox runner for untrusted AI code.
 - [Computronium](https://github.com/causalens-labs/computronium) - Self-hosted platform that runs Claude Code, Codex, Pi, or OpenCode workers in per-run smolvm microVMs, with secrets kept outside the sandbox and allowlisted network egress.
 - [K7](https://github.com/katakate/k7) - Self-hosted lightweight VM sandbox infrastructure with API and SDK support.
