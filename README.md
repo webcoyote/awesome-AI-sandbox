@@ -120,6 +120,7 @@ AI coding agents are useful precisely because they can read files, run commands,
 - [predicate-secure](https://github.com/PredicateSystems/predicate-secure) - Policy-based authorization and post-run verification for agents.
 - [punkgo-jack](https://github.com/PunkGo/punkgo-jack) - Audit and receipt layer for agent actions via Merkle-logged hook events.
 - [shannot](https://github.com/corv89/shannot) - Human-in-the-loop execution and approval flow for LLM agents.
+- [Beacon Firewall](https://github.com/Beaconfirewall/beacon) - Offline firewall for AI coding agents and MCP tools that checks each command or tool call before it runs and blocks .env leaks, rm -rf and prompt-injection-driven actions.
 
 ### Linux
 
