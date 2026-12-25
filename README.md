@@ -112,6 +112,7 @@ AI coding agents are useful precisely because they can read files, run commands,
 
 ### Multiplatform
 
+- [AgentVault](https://github.com/ofraMesseJ/AgentVault) - Deterministic SQLite WAL per-agent spend firewall, allowlist guard, and instant kill switch for autonomous AI agents.
 - [claude-rule-enforcer](https://github.com/tech-and-ai/claude-rule-enforcer) - Restriction and rules enforcement around Claude Code behavior.
 - [Cupcake](https://github.com/eqtylab/cupcake) - OPA/Rego-based hook enforcement for coding agents.
 - [deepclause-sdk](https://github.com/deepclause/deepclause-sdk) - Policy/runtime SDK for DML-style authorization logic.
