@@ -82,6 +82,7 @@ AI coding agents are useful precisely because they can read files, run commands,
 - [nervos](https://github.com/ashishgituser/nervos) - Firecracker-microVM sandbox for AI agents.
 - [python-firecracker](https://github.com/okeso/python-firecracker) - Python interface for Firecracker rather than a full agent sandbox product.
 - [arrakis](https://github.com/abshkbh/arrakis) - Self-hosted microVM sandbox for agent code execution and computer use, with snapshot-based backtracking, a REST API, and a Python SDK.
+- [Uno](https://uno.place/sandboxes/) - Managed Linux Firecracker microVMs for persistent cloud computers and ephemeral AI-agent sandboxes, with idle sleep/wake on incoming requests, REST API (including keyless Instant Sandboxes), and Remote MCP.
 
 ## Containers, LXC, and packaged runtimes
 
