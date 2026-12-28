@@ -1,4 +1,3 @@
-
 # Awesome AI Sandboxing
 
 > A curated list of projects, tools, and references for running AI agents inside safer execution environments, with a focus on open-source solutions.
@@ -113,6 +112,7 @@ AI coding agents are useful precisely because they can read files, run commands,
 
 ### Multiplatform
 
+- [bloodwall](https://github.com/yanstd888/bloodwall) - Hook-level policy layer for Claude Code: denies credential reads and destructive commands, redacts secrets before the model sees tool output, hash-pins MCP configs.
 - [claude-rule-enforcer](https://github.com/tech-and-ai/claude-rule-enforcer) - Restriction and rules enforcement around Claude Code behavior.
 - [Cupcake](https://github.com/eqtylab/cupcake) - OPA/Rego-based hook enforcement for coding agents.
 - [deepclause-sdk](https://github.com/deepclause/deepclause-sdk) - Policy/runtime SDK for DML-style authorization logic.
