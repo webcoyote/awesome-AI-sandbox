@@ -164,6 +164,7 @@ AI coding agents are useful precisely because they can read files, run commands,
 - [cagent](https://github.com/noperator/cagent) - Related repository mentioned in sandbox-isolation discussion; not clearly positioned as a general-purpose sandbox product.
 - [co-do](https://github.com/paulkinlan/co-do) - Browser-as-sandbox experiment, useful conceptually but narrower than a general local sandbox.
 - [construct-cli](https://github.com/estebanforge/construct-cli) - Secure loading/execution project for AI agents.
+- [Depot Sandboxes](https://depot.dev/docs/sandboxes/overview) - Hosted, isolated Linux microVMs for running agent code and tests, with Docker inside and a Node.js SDK. Commercial service.
 - [forgemax](https://github.com/postrv/forgemax) - MCP gateway with sandboxed code execution for tool orchestration.
 - [litterbox](https://github.com/gerharddc/litterbox) - Deep-dive repository about agent sandboxes; more analysis than runtime.
 - [microsandbox](https://github.com/zerocore-ai/microsandbox) - Sandbox-focused exploration rather than a clearly defined end-user runtime.
