@@ -29,6 +29,7 @@ AI coding agents are useful precisely because they can read files, run commands,
 - [workmux](https://github.com/raine/workmux) - Git worktree and `tmux` workflow isolation; useful alongside a real sandbox, but not a full security boundary by itself.
 - [yoloAI](https://github.com/kstenerud/yoloai) - Multi-backend local runner that can use macOS Seatbelt, Tart, or Docker with review/apply workflow.
 - [aigate](https://github.com/axeforging/aigate) - Kernel-enforced file, command, and network isolation for coding agents using `bubblewrap` on Linux, Seatbelt on macOS, and AppContainer on Windows.
+- [Cantainer](https://github.com/cantainer/cantainer) - Rootless, per-executable sandbox for AI agent tools and MCP servers using Landlock/seccomp on Linux and experimental Seatbelt support on Apple silicon macOS; supports signed OCI packages. Experimental and unaudited.
 
 ### macOS
 
