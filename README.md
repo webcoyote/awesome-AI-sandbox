@@ -67,6 +67,7 @@ AI coding agents are useful precisely because they can read files, run commands,
 
 ### macOS
 
+- [ai-vault](https://github.com/0xStorm1337/ai-vault) - Per-project Lima VMs on an encrypted disk image, plus throwaway Apple `container` microVMs, with API keys kept in the host Keychain behind a route-allowlisting proxy.
 - [Chamber](https://github.com/cirruslabs/chamber) - Ephemeral Tart-based macOS VM runner for Claude or Codex.
 - [ClodPod](https://github.com/webcoyote/clodpod) - macOS VM workflow that maps host projects into a guest environment.
 - [lima-devbox](https://github.com/recodelabs/lima-devbox) - Lima-based VM dev sandbox workflow for Mac.
