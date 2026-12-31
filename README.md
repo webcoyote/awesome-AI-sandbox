@@ -29,6 +29,7 @@ AI coding agents are useful precisely because they can read files, run commands,
 - [workmux](https://github.com/raine/workmux) - Git worktree and `tmux` workflow isolation; useful alongside a real sandbox, but not a full security boundary by itself.
 - [yoloAI](https://github.com/kstenerud/yoloai) - Multi-backend local runner that can use macOS Seatbelt, Tart, or Docker with review/apply workflow.
 - [aigate](https://github.com/axeforging/aigate) - Kernel-enforced file, command, and network isolation for coding agents using `bubblewrap` on Linux, Seatbelt on macOS, and AppContainer on Windows.
+- [procbox](https://github.com/vovanmix-oss/procbox) - Zero-Docker OS-native subprocess confinement SDK using Linux Landlock/bubblewrap, macOS Seatbelt, and an SSRF-blocking domain proxy.
 
 ### macOS
 
