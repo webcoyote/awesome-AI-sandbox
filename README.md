@@ -187,6 +187,7 @@ AI coding agents are useful precisely because they can read files, run commands,
 - [Hacker News discussion: Agent Safehouse](https://news.ycombinator.com/item?id=47301085) - Discussion of recent local agent-isolation approaches.
 - [Hacker News discussion: Let's discuss sandbox isolation](https://news.ycombinator.com/item?id=47184049) - Practitioner thread comparing user accounts, VMs, `bubblewrap`, and related approaches.
 - [Hacker News thread 47343927](https://news.ycombinator.com/item?id=47343927) - Additional discussion on permissions and coarse-grained approval models.
+- [Agent Sandbox Benchmarks](https://agentsandboxbenchmarks.com) - Cost, speed, and reliability benchmarks across 30 AI agent sandbox providers, measured by cost per completed agent task ([open-source harness](https://github.com/Dedicat-Cloud/yet-another-ai-sandbox-benchmark)).
 
 ## Contributing
 
